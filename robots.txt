@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://murat6312.github.io/mehmet-metin-tekin/sitemap.xml
